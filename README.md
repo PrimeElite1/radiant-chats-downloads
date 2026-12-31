@@ -11,5 +11,5 @@ Release: [Radiant Chats 1.1.5](https://github.com/PrimeElite1/radiant-chats-down
 - File: `Radiant-Chats-1.1.5.apk`
 - Package: `com.aistudio.shadowchats.kxmpzq`
 - Build: debug-signed build
-- Size: 76,300,151 bytes
-- SHA-256: `4d68ba9a68eb16b1cc45c428fd407342f6ffbc707c90fadad8ad0f235576e03e`
+- Size: 76,958,857 bytes
+- SHA-256: `7e689bfbb5330270b424e68e8527b951b1b48d0b17f634678ff5209cdbe30081`
